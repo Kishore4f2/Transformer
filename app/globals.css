@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base-dark: #0b0b0b;
+  --color-accent-metal: #B71C1C;
+  --color-neutral-carbon: #2a2a2a;
+  
+  --font-orbitron: var(--font-orbitron);
+  --font-rajdhani: var(--font-rajdhani);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-base-dark);
+    color: white;
+    font-family: var(--font-rajdhani), sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-orbitron), sans-serif;
+  }
+}
